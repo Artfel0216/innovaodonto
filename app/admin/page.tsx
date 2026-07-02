@@ -134,6 +134,7 @@ export default function AdminPage() {
               stroke="currentColor"
               strokeWidth="1.5"
               className="mx-auto mb-4 text-zinc-300"
+              aria-hidden="true"
             >
               <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2" />
               <circle cx="9" cy="7" r="4" />
